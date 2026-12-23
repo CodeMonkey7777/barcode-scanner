@@ -18,9 +18,9 @@ def setup_database():
         )
     ''')
     sample_items = [
-        ("8901058000290", "Maggi Noodles 70g", 14.00, 0.00),
-        ("8901725121112", "Sunfeast Dark Fantasy", 40.00, 5.00),
-        ("8901491101837", "Lays Classic Salted", 20.00, 2.00)
+        ("1000000000001", "Maggi Noodles 70g", 14.00, 0.00),
+        ("1000000000002", "Sunfeast Dark Fantasy", 40.00, 5.00),
+        ("1000000000003", "Lays Classic Salted", 20.00, 2.00)
     ]
     cursor.executemany("INSERT OR IGNORE INTO products VALUES (?, ?, ?, ?)", sample_items)
     conn.commit()
